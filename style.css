@@ -1,0 +1,91 @@
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #2f3640;
+  text-align: center;
+  margin: 0;
+  padding: 20px 0;
+}
+
+/* Container to center all cards */
+.container {
+  width: 700px;
+  margin: 0 auto;
+}
+
+/* Card design */
+.card-white {
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect on cards */
+.card-white:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Profile picture */
+.img-circle {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin: 20px 0;
+}
+
+/* Button style for links */
+.btn {
+  display: inline-block;
+  background-color: #e84118;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #c23616;
+}
+
+/* Headings */
+h1 {
+  color: #273c75;
+}
+
+h2, h3, h4 {
+  color: #40739e;
+}
+
+/* Paragraphs */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px; /* spacing between paragraphs */
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Horizontal inline list */
+.list-inline > li {
+  display: inline;
+  padding: 0 15px;
+}
+
+/* Optional: add spacing between list and previous paragraph */
+.card-white p + .list-inline {
+  margin-top: 10px;
+}
